@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEXORA FOOD | Kuryer Paneli</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="courier.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            LEXORA <span>FOOD</span>
+        </a>
+        <span class="panel-name">KURYER PANELİ</span>
+    </header>
+
+    <main>
+        <section class="courier-box">
+
+            <div class="delivery-icon">🛵</div>
+
+            <h1>KURYER PANELİ</h1>
+            <p class="subtitle">
+                Sifarişini seç və çatdırılma mövqeyini paylaş.
+            </p>
+
+            <!-- KURYER GİRİŞ PANELİ -->
+<div id="courierLogin">
+    <h2>Kuryer girişi</h2>
+
+    <input
+        type="text"
+        id="courierUsername"
+        placeholder="İstifadəçi adı (courier1)"
+    >
+
+    <input
+        type="password"
+        id="courierPassword"
+        placeholder="Şifrə"
+    >
+
+    <button id="courierLoginBtn">Daxil ol</button>
+
+    <p id="loginMessage"></p>
+</div>
+
+<!-- KURYER SİFARİŞLƏRİ -->
+<div id="courierPanel" style="display:none;">
+
+    <h2>Aktiv sifarişlərim</h2>
+
+    <button id="courierLogoutBtn">Çıxış</button>
+
+    <div id="assignedOrders">
+        Sifarişlər yüklənir...
+    </div>
+
+    <label for="orderId">Sifariş nömrəsi</label>
+    <input
+        type="text"
+        id="orderId"
+        placeholder="Sifariş nömrəsini daxil et"
+    >
+
+</div>
+
+<label for="orderId">Sifariş nömrəsi</label>
+<input type="text" id="orderId" placeholder="Sifariş nömrəsini daxil et">
+
+            <div class="gps-box">
+                <div class="gps-icon">📍</div>
+                <h3>GPS MÖVQEYİ</h3>
+                <p id="gpsStatus">Mövqe hələ paylaşılmayıb.</p>
+
+                <button id="startGps">
+                    GPS İCAZƏSİ VER
+                </button>
+
+                <button id="stopGps" disabled>
+                    MÖVQE PAYLAŞIMINI DAYANDIR
+                </button>
+            </div>
+
+            <div id="courierMessage"></div>
+            <div id="map"></div>
+
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="courier.js"></script>
+</body>
+</html>

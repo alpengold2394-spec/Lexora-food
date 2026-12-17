@@ -1,0 +1,130 @@
+.product-form-section,
+.products-list-section {
+    background: #171525;
+    border: 1px solid #302849;
+    border-radius: 18px;
+    padding: 25px;
+    margin-top: 25px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.product-form-section h2,
+.products-list-section h2 {
+    color: #fff;
+    margin-bottom: 22px;
+}
+
+#productForm {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+#productForm input,
+#productForm textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    background: #0e0c18;
+    color: white;
+    border: 1px solid #39304e;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+#productForm input:focus,
+#productForm textarea:focus {
+    border-color: #a66cff;
+    box-shadow: 0 0 10px rgba(166, 108, 255, 0.2);
+}
+
+#productForm textarea {
+    grid-column: 1 / -1;
+    min-height: 100px;
+    resize: vertical;
+}
+
+#productForm button {
+    grid-column: 1 / -1;
+    padding: 15px;
+    background: linear-gradient(135deg, #8c45e8, #bd72ff);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#productForm button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(166, 108, 255, 0.3);
+}
+
+#productMessage {
+    margin-top: 15px;
+    color: #b9ffca;
+}
+
+#productsList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.product-card {
+    background: #100e1b;
+    border: 1px solid #332849;
+    border-radius: 14px;
+    padding: 17px;
+    color: white;
+}
+
+.product-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.product-card h3 {
+    margin: 5px 0;
+}
+
+.product-card p {
+    color: #aaa2ba;
+    font-size: 14px;
+}
+
+.product-card .product-price {
+    color: #c18aff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.product-card button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #8c45e8;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.product-card button:hover {
+    background: #a96aff;
+}
+
+@media (max-width: 700px) {
+    #productForm {
+        grid-template-columns: 1fr;
+    }
+
+    #productForm textarea,
+    #productForm button {
+        grid-column: auto;
+    }
+}

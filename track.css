@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #090909;
+    color: white;
+}
+
+header {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #252525;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #d4af37;
+}
+
+.back {
+    color: #d4af37;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+main {
+    min-height: calc(100vh - 85px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.tracking-box {
+    width: 100%;
+    max-width: 520px;
+    padding: 45px 35px;
+    text-align: center;
+    background: #111;
+    border: 1px solid #393020;
+    border-radius: 18px;
+    box-shadow: 0 15px 50px #000;
+}
+
+.icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #d4af37;
+    font-size: 27px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.tracking-box > p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 16px;
+    background: #1b1b1b;
+    border: 1px solid #444;
+    border-radius: 8px;
+    color: white;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #d4af37;
+}
+
+button {
+    padding: 16px;
+    background: #d4af37;
+    color: #090909;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #f0cf65;
+    transform: translateY(-2px);
+}
+
+#trackResult {
+    margin-top: 25px;
+    color: #d4af37;
+    line-height: 1.8;
+}
+
+@media (max-width: 500px) {
+    header {
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .tracking-box {
+        padding: 35px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
+/* KURYER XƏRİTƏSİ */
+#courierMap {
+    width: 100%;
+    height: 380px;
+    margin-top: 25px;
+    border: 1px solid #d4af37;
+    border-radius: 14px;
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* KURYER İŞARƏSİ */
+.courier-marker {
+    background: transparent !important;
+    border: none !important;
+    font-size: 32px;
+    line-height: 40px;
+    text-align: center;
+}
+
+/* XƏRİTƏ STATUSU */
+#mapStatus {
+    margin-top: 15px;
+    color: #d4af37;
+    font-size: 14px;
+    line-height: 1.6;
+}

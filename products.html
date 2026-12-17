@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEXORA FOOD | Məhsullar</title>
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="products.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h1>LEXORA<span>FOOD</span></h1>
+        <p class="admin-label">ADMIN PANEL</p>
+
+        <nav>
+            <a href="admin.html">◈ Sifarişlər</a>
+            <a href="products.html" class="active">▣ Məhsullar</a>
+            <a href="index.html">⌂ Ana səhifə</a>
+        </nav>
+
+        <p class="sidebar-bottom">LEXORA FOOD © 2026</p>
+    </aside>
+
+    <main>
+        <header>
+            <div>
+                <p class="small-title">İDARƏETMƏ MƏRKƏZİ</p>
+                <h2>Məhsullar</h2>
+            </div>
+            <div class="admin-badge">● ADMIN</div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <p>LEXORA FOOD</p>
+                <h2>Məhsul idarəetməsi</h2>
+                <span>Məhsullarını buradan əlavə et və idarə et.</span>
+            </div>
+            <div class="welcome-icon">✦</div>
+        </section>
+
+        <section class="product-form-section">
+            <h2>Yeni məhsul əlavə et</h2>
+
+            <form id="productForm">
+                <input id="productName" type="text"
+                    placeholder="Məhsulun adı" required>
+
+                <input id="productPrice" type="number"
+                    placeholder="Qiymət (AZN)" min="0.01"
+                    step="0.01" required>
+
+                <input id="productCategory" type="text"
+                    placeholder="Kateqoriya" required>
+
+                <label for="productImage">
+    Məhsul şəkli (maksimum 5 MB)
+</label>
+
+<input
+    id="productImage"
+    type="file"
+    accept="image/jpeg,image/png,image/webp,image/gif"
+>
+
+<img
+    id="imagePreview"
+    alt="Şəkil önizləməsi"
+    style="display:none; max-width:180px; border-radius:10px;"
+>
+
+                <textarea id="productDescription"
+                    placeholder="Məhsul haqqında məlumat"></textarea>
+
+                <button type="submit">+ Məhsul əlavə et</button>
+            </form>
+
+            <p id="productMessage"></p>
+        </section>
+
+        <section class="products-list-section">
+            <h2>Bütün məhsullar</h2>
+            <div id="productsList">
+                <p>Məhsullar yüklənir...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="products.js"></script>
+</body>
+</html>

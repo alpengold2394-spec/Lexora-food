@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEXORA FOOD | Admin</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h1>LEXORA<span>FOOD</span></h1>
+        <p class="admin-label">ADMIN PANEL</p>
+
+        <nav>
+    <a href="admin.html" class="active">◈ Sifarişlər</a>
+    <a href="products.html">▣ Məhsullar</a>
+    <a href="index.html">⌂ Ana səhifə</a>
+</nav>
+
+        <p class="sidebar-bottom">LEXORA FOOD © 2026</p>
+    </aside>
+
+    <main>
+        <header>
+            <div>
+                <p class="small-title">İDARƏETMƏ MƏRKƏZİ</p>
+                <h2>Sifarişlər</h2>
+            </div>
+            <div class="admin-badge">● ADMIN</div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <p>LEXORA FOOD</p>
+                <h2>İdarəetmə panelinə xoş gəlmisən.</h2>
+                <span>Sifarişlərini buradan idarə edə bilərsən.</span>
+            </div>
+            <div class="welcome-icon">✦</div>
+        </section>
+
+        <section class="stats-section">
+            <h2>Satış statistikası</h2>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span>Ümumi sifarişlər</span>
+                    <h3 id="totalOrders">0</h3>
+                </div>
+
+                <div class="stat-card">
+                    <span>Ümumi satış</span>
+                    <h3 id="totalSales">0 AZN</h3>
+                </div>
+                <div class="stat-card">
+    <span>Gözlənilən məbləğ</span>
+    <h3 id="expectedSales">0 AZN</h3>
+</div>
+
+                <div class="stat-card">
+                    <span>Bugünkü satış</span>
+                    <h3 id="todaySales">0 AZN</h3>
+                </div>
+
+                <div class="stat-card">
+                    <span>Gözləyən sifarişlər</span>
+                    <h3 id="pendingOrders">0</h3>
+                </div>
+            </div>
+        </section>
+        <section class="charts-section">
+    <h2>Satış qrafikləri</h2>
+
+    <div class="charts-grid">
+        <div class="chart-card">
+            <h3>Son 7 gün</h3>
+            <canvas id="dailyChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>Son 6 ay</h3>
+            <canvas id="monthlyChart"></canvas>
+        </div>
+    </div>
+</section>
+        <section class="orders-section">
+            <h2>Bütün sifarişlər</h2>
+            <div id="orders">
+                <p>Sifarişlər yüklənir...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

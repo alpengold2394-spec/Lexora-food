@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LEXORA FOOD | Sifarişimi izlə</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="track.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            LEXORA <span>FOOD</span>
+        </a>
+
+        <a href="index.html" class="back">
+            Ana səhifə
+        </a>
+    </header>
+
+    <main>
+        <section class="tracking-box">
+
+            <div class="icon">🛵</div>
+
+            <h1>SİFARİŞİNİ İZLƏ</h1>
+
+            <p>
+                İzləmə kodunu daxil et və kuryerinin yerini öyrən.
+            </p>
+
+            <form id="trackForm">
+                <input
+                    type="text"
+                    id="trackingToken"
+                    placeholder="İzləmə kodu"
+                    required
+                >
+
+                <button type="submit">
+                    SİFARİŞİ AXTAR →
+                </button>
+            </form>
+
+            <div id="trackResult"></div>
+
+            <div id="courierMap"></div>
+
+            <p id="mapStatus">
+                Kuryerin mövqeyi gözlənilir...
+            </p>
+
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="track.js"></script>
+
+</body>
+</html>

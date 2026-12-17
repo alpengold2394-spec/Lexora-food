@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Ramen",
+    "price": 12,
+    "category": "Fast Food",
+    "image": "",
+    "description": "Dadlı klassik ramen",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Italian Pizza",
+    "price": 15,
+    "category": "Pizza",
+    "image": "",
+    "description": "İtalyan üslubunda pizza",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Royal Burger",
+    "price": 10,
+    "category": "Burger",
+    "image": "",
+    "description": "Royal burger",
+    "active": true
+  }
+]
